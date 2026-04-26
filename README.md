@@ -81,4 +81,4 @@ To demonstrate how IoT technology can be applied to improve urban waste manageme
 ---
 
 ## Author
-Final Year Project – IoT Dumpster Monitoring System
+Sensor Project – IoT Dumpster Monitoring System
